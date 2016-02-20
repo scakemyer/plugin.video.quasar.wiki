@@ -6,5 +6,15 @@ Sometimes a torrent won't get going fast enough to start playing before the non 
 Make sure to set 'Background handling of torrents' in Quasar settings (General Tab).  This will allow you to start the torrent, and if it times out, let the torrent continue to download, and for you to then play the torrent from the 
 'Torrents' Quasar menu option.  For the moment, you will have to manage that torrent manually.  Upgrades are planned to this process.
 
+### Kodi Library adds a weird show that I didn't add, and ignores the other shows that I really did add
+
+If you set library path to be X:\Files\
+
+Then quasar saves to X:\Files\Shows
+                     X:\Files\Movies
+
+So set your library accordingly, if you point it to X:\Files\ only, it will pick up Shows incorrectly as something else and ignore what's below.  The correct source setting is, for TV shows - X:\Files\Shows  , for Movie Library, X:\Files\Movies.
+
+
 
 
