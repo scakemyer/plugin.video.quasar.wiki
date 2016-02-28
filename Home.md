@@ -16,5 +16,9 @@ Then quasar saves to X:\Files\Shows
 So set your library accordingly, if you point it to X:\Files\ only, it will pick up Shows incorrectly as something else and ignore what's below.  The correct source setting is, for TV shows - X:\Files\Shows  , for Movie Library, X:\Files\Movies.
 
 
+### Files hang around after I'm done watching and I don't want them to do so
+
+The 'background handling of torrents' option is a little confusing in combination with the 'keep files' option, 
+if you don't have the space and don't want to manually manage the files, disable the 'background handling of torrents' option.
 
 
