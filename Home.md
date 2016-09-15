@@ -1,3 +1,10 @@
+# If you are opening a new issue please follow these guidelines:
+
+## State your platform, exact version of plugin, and exact version of Kodi / Openelec/ etcetera.
+## Please try a clean install of both Kodi and the addon wherever possible to confirm the error first. State you've done this.
+## Provide a log.
+## If your issue is too vague and doesn't include this information, it will be closed without comment.
+
 # Common questions and problems:
 
 ### What to do if Quasar/Kodi times out before your torrent can start playing?
