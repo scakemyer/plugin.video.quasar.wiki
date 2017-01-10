@@ -13,6 +13,10 @@ Sometimes a torrent won't get going fast enough to start playing before the non 
 Make sure to set 'Background handling of torrents' in Quasar settings (General Tab).  This will allow you to start the torrent, and if it times out, let the torrent continue to download, and for you to then play the torrent from the 
 'Torrents' Quasar menu option.  For the moment, you will have to manage that torrent manually.  Upgrades are planned to this process.
 
+### I want to try out the fantastic Web UI for Quasar but I don't know how to access it?
+
+Use a browser to go to: http://<Kodi hostname or IP>:65251/web/
+
 ### Kodi Library adds a weird show that I didn't add, and ignores the other shows that I really did add
 
 If you set library path to be X:\Files\
