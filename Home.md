@@ -7,7 +7,10 @@ You can now choose to keep downloading when Quasar asks you, or enable 'Do not a
 
 ### I want to try out the fantastic Web UI for Quasar but I don't know how to access it?
 
-Use a browser to go to: `http://<Kodi hostname or IP>:65251/web/`
+Use a browser to go to:
+```
+http://<Kodi hostname or IP>:65251/web/
+```
 
 ### Kodi Library adds a weird show that I didn't add, and ignores the other shows that I really did add
 
