@@ -1,5 +1,3 @@
-## Common questions and problems
-
 ### What to do if Quasar/Kodi times out before your torrent can start playing?
 Sometimes a torrent won't get going fast enough to start playing before the timeout kicks in. You can increase that timeout in the settings, at the bottom of the "General" tab, with the "Initial buffering timeout (seconds)" setting. The default value is 300 seconds (5 minutes) and can be increased up to 900 seconds (15 minutes).
 
